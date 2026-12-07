@@ -1,0 +1,53 @@
+/* Whose Room Is It? module: extra styles. Uses the platform's navy and gold variables. Scoped to .wr. */
+.wr .wr-top{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:12px}
+.wr .headline .hl{display:flex;align-items:flex-start;gap:10px;margin:8px 0 4px}
+.wr .headline .hl > div{flex:1;min-width:0}
+.wr .headline .hl b{display:block;font:700 30px/1.15 var(--serif);color:var(--ink)}
+.wr .headline .hl b.late{color:var(--navy)}
+.wr .headline .hl small{display:block;color:var(--muted);font-size:12px;margin-top:4px}
+.wr .headline .arrow{flex:0 0 auto;font-size:26px;color:var(--gold);padding-top:2px}
+.wr .headline .change{font-weight:700;color:var(--floorink);margin:6px 0 2px}
+.wr .streak{align-self:start}
+.wr .streak .tv span{font-size:13px;color:var(--muted);font-weight:600}
+.wr h2.weak{font:700 22px/1.25 var(--serif);color:var(--navy);margin:4px 0}
+.wr table.moves td:not(:first-child),.wr table.moves th:not(:first-child){text-align:center}
+.wr table.moves tr.lo td{background:var(--goldl);font-weight:700}
+.wr table.tools tr.pick td{background:var(--goldl)}
+.wr table.tools small{color:var(--muted)}
+.wr .now b.sm{font-size:14px;line-height:1.3}
+.wr details.entry{background:#fff;border:1px solid var(--rule);border-radius:12px;margin:8px 0}
+.wr details.entry summary{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:baseline;padding:12px 14px;cursor:pointer;list-style:none}
+.wr details.entry summary::-webkit-details-marker{display:none}
+.wr details.entry .ed{color:var(--muted);font-size:13px;white-space:nowrap}
+.wr details.entry .et{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wr details.entry .em{color:var(--navy);font-size:13px;white-space:nowrap;letter-spacing:.04em}
+.wr details.entry[open] summary{border-bottom:1px solid var(--rule)}
+.wr .entry-body{padding:10px 14px 14px}
+.wr .entry-body .field input,.wr .entry-body .field textarea,.wr .entry-body .field select{background:var(--goldl)}
+.wr div.field{display:block;margin:10px 0}
+.wr div.field > span{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.wr .marks{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.wr .mk{border:1px solid var(--rule);background:#fff;border-radius:10px;padding:8px 4px;font-size:20px;font-weight:700;line-height:1.1;cursor:pointer;color:var(--ink)}
+.wr .mk small{display:block;font-size:11px;font-weight:500;color:var(--muted)}
+.wr .mk0[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.wr .mk1[aria-pressed="true"]{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.wr .mk2[aria-pressed="true"]{background:var(--missbar);color:var(--ink);border-color:#8C949E}
+.wr .mk[aria-pressed="true"] small{color:inherit}
+.wr .plan{display:grid;gap:8px;margin-bottom:8px}
+.wr .pday{display:grid;grid-template-columns:64px 1fr auto;gap:10px;align-items:center;background:#fff;border:1px solid var(--rule);border-radius:12px;padding:10px 12px}
+.wr .pday.done{background:var(--greenl);border-color:#9fc9ae}
+.wr .pday.nextday{border:2px solid var(--gold)}
+.wr .pday .pd b{display:block}
+.wr .pday small{display:block;color:var(--muted);font-size:12px}
+.wr .pday small.ok{color:var(--green);font-weight:600}
+.wr .checkrow{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--miss)}
+.wr .checkrow input{margin-top:5px;width:20px;height:20px;flex:0 0 auto}
+.wr .weekrow{display:grid;grid-template-columns:1fr;gap:0 10px;border-bottom:1px solid var(--miss);padding:6px 0}
+.wr .chips.jump{margin:0 0 12px}
+.wr .chips.jump .chip{text-decoration:none}
+.wr details.ref{margin-top:10px}
+.wr details.ref summary{cursor:pointer;font-weight:600;color:var(--navy)}
+@media (min-width:760px){
+  .wr .wr-top{grid-template-columns:1fr 220px}
+  .wr .weekrow{grid-template-columns:140px 1fr 180px;align-items:end}
+}
